@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js">
+
+     </script>
+     <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Skills test</title>
+    </head>
+    <style>
+      body{
+        background-image:url(https://i.pinimg.com/736x/d0/6a/9c/d06a9c88d825f7eb5e4a9a24b4fd4157.jpg) ;
+        background-repeat: no-repeat;
+		background-size: cover;
+		background-attachment: fixed;
+      }
+    </style>
+
+    <body>
+        <center>
+            <br><br>
+            <br><br>
+
+             <h1 style="color: #9a0dc4;">𓏲ּ𝄢⋆.˚🦋School Club Info🦋˚.𓏲ּ𝄢</h1>
+
+            <br><br>
+
+            <p> ˚˖🔮✧˚.Choose a Club ˚˖🔮✧˚.</p>
+            <br>
+        <select class="select from-control" id="select" required>
+            <option value="0">Choose a Club</option>
+            <option value="1">Communications Arts Club</option>
+            <option value="2">Science Club</option>
+            <option value="3">Math Club</option>
+            <option value="4">Social Science Club</option>
+            <option value="5">Marching Band</option>
+            <option value="6">COCC</option>
+            <option value="7">Glee Club</option>
+            <option value="8">Dance Club</option>
+            <option value="9">Volleyball Varsity</option>
+            <option value="10">Basketball Varsity</option>
+        </select>
+        <br><br>
+        
+
+        <button py-click ="club_info" class ="from-control" id="club_info">Show Club info</button>
+
+        <div class="outputs" id="info_output"></div>
+        </center>
+        
+        <script type="py" src="main.py"></script>
+    </body>
+    </html>
